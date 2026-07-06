@@ -1,1 +1,210 @@
-IyBHaXQgQ29tbWFuZHMgUmVmZXJlbmNlIEd1aWRlCgpBIHF1aWNrIHJlZmVyZW5jZSBmb3IgY29tbW9ubHkgdXNlZCBHaXQgY29tbWFuZHMgZm9yIGRheS10by1kYXkgZGV2ZWxvcG1lbnQuCgotLS0KCiMjIDEuIFNldHVwICYgQ29uZmlndXJhdGlvbgoKYGBgYmFzaAojIFNldCB5b3VyIHVzZXJuYW1lIGFuZCBlbWFpbApnaXQgY29uZmlnIC0tZ2xvYmFsIHVzZXIubmFtZSAiWW91ciBOYW1lIgpnaXQgY29uZmlnIC0tZ2xvYmFsIHVzZXIuZW1haWwgInlvdUBleGFtcGxlLmNvbSIKCiMgVmlldyBhbGwgY29uZmlndXJhdGlvbgpnaXQgY29uZmlnIC0tbGlzdApgYGAKCi0tLQoKIyMgMi4gSW5pdGlhbGl6ZSAmIENsb25lCgpgYGBiYXNoCiMgSW5pdGlhbGl6ZSBhIG5ldyByZXBvc2l0b3J5CmdpdCBpbml0CgojIENsb25lIGFuIGV4aXN0aW5nIHJlcG9zaXRvcnkKZ2l0IGNsb25lIGh0dHBzOi8vZ2l0aHViLmNvbS91c2VybmFtZS9yZXBvLmdpdAoKIyBDbG9uZSBhIHNwZWNpZmljIGJyYW5jaApnaXQgY2xvbmUgLWIgPGJyYW5jaC1uYW1lPiBodHRwczovL2dpdGh1Yi5jb20vdXNlcm5hbWUvcmVwby5naXQKYGBgCgotLS0KCiMjIDMuIFN0YWdpbmcgJiBDb21taXR0aW5nCgpgYGBiYXNoCiMgQ2hlY2sgcmVwb3NpdG9yeSBzdGF0dXMKZ2l0IHN0YXR1cwoKIyBBZGQgYSBzcGVjaWZpYyBmaWxlIHRvIHN0YWdpbmcKZ2l0IGFkZCA8ZmlsZW5hbWU+CgojIEFkZCBhbGwgY2hhbmdlZCBmaWxlcyB0byBzdGFnaW5nCmdpdCBhZGQgLgoKIyBDb21taXQgc3RhZ2VkIGNoYW5nZXMgd2l0aCBhIG1lc3NhZ2UKZ2l0IGNvbW1pdCAtbSAiWW91ciBjb21taXQgbWVzc2FnZSIKCiMgQWRkIGFuZCBjb21taXQgaW4gb25lIHN0ZXAgKHRyYWNrZWQgZmlsZXMgb25seSkKZ2l0IGNvbW1pdCAtYW0gIllvdXIgY29tbWl0IG1lc3NhZ2UiCgojIFZpZXcgY29tbWl0IGhpc3RvcnkKZ2l0IGxvZyAtLW9uZWxpbmUKYGBgCgotLS0KCiMjIDQuIFB1c2ggJiBQdWxsCgpgYGBiYXNoCiMgLS0tIFBVU0ggLS0tCgojIFB1c2ggbG9jYWwgY29tbWl0cyB0byB0aGUgcmVtb3RlIHJlcG9zaXRvcnkKZ2l0IHB1c2ggb3JpZ2luIDxicmFuY2gtbmFtZT4KCiMgUHVzaCB0byBtYWluIGJyYW5jaApnaXQgcHVzaCBvcmlnaW4gbWFpbgoKIyBQdXNoIGFuZCBzZXQgdXBzdHJlYW0gdHJhY2tpbmcgKGZpcnN0IHRpbWUpCmdpdCBwdXNoIC11IG9yaWdpbiA8YnJhbmNoLW5hbWU+CgojIEZvcmNlIHB1c2ggKHVzZSB3aXRoIGNhdXRpb24pCmdpdCBwdXNoIC0tZm9yY2Ugb3JpZ2luIDxicmFuY2gtbmFtZT4KCiMgLS0tIFBVTEwgLS0tCgojIEZldGNoIGFuZCBtZXJnZSByZW1vdGUgY2hhbmdlcyBpbnRvIGN1cnJlbnQgYnJhbmNoCmdpdCBwdWxsIG9yaWdpbiA8YnJhbmNoLW5hbWU+CgojIFB1bGwgZnJvbSBtYWluIGJyYW5jaApnaXQgcHVsbCBvcmlnaW4gbWFpbgoKIyBQdWxsIHdpdGggcmViYXNlIChhdm9pZHMgbWVyZ2UgY29tbWl0cykKZ2l0IHB1bGwgLS1yZWJhc2Ugb3JpZ2luIDxicmFuY2gtbmFtZT4KCiMgRmV0Y2ggb25seSAobm8gbWVyZ2UpCmdpdCBmZXRjaCBvcmlnaW4KYGBgCgotLS0KCiMjIDUuIEJyYW5jaGluZwoKYGBgYmFzaAojIExpc3QgYWxsIGxvY2FsIGJyYW5jaGVzCmdpdCBicmFuY2gKCiMgTGlzdCBhbGwgcmVtb3RlIGJyYW5jaGVzCmdpdCBicmFuY2ggLXIKCiMgQ3JlYXRlIGEgbmV3IGJyYW5jaApnaXQgYnJhbmNoIDxicmFuY2gtbmFtZT4KCiMgU3dpdGNoIHRvIGEgYnJhbmNoCmdpdCBjaGVja291dCA8YnJhbmNoLW5hbWU+CgojIENyZWF0ZSBhbmQgc3dpdGNoIGluIG9uZSBjb21tYW5kCmdpdCBjaGVja291dCAtYiA8YnJhbmNoLW5hbWU+CgojIERlbGV0ZSBhIGJyYW5jaApnaXQgYnJhbmNoIC1kIDxicmFuY2gtbmFtZT4KYGBgCgotLS0KCiMjIDYuIE1lcmdlICYgUmViYXNlCgpgYGBiYXNoCiMgTWVyZ2UgYSBicmFuY2ggaW50byB0aGUgY3VycmVudCBicmFuY2gKZ2l0IG1lcmdlIDxicmFuY2gtbmFtZT4KCiMgUmViYXNlIGN1cnJlbnQgYnJhbmNoIG9udG8gYW5vdGhlcgpnaXQgcmViYXNlIDxicmFuY2gtbmFtZT4KYGBgCgotLS0KCiMjIDcuIFVuZG8gJiBSZXNldAoKYGBgYmFzaAojIFVuc3RhZ2UgYSBmaWxlCmdpdCByZXNldCBIRUFEIDxmaWxlbmFtZT4KCiMgRGlzY2FyZCBsb2NhbCBjaGFuZ2VzIGluIGEgZmlsZQpnaXQgY2hlY2tvdXQgLS0gPGZpbGVuYW1lPgoKIyBSZXZlcnQgYSBzcGVjaWZpYyBjb21taXQgKGNyZWF0ZXMgYSBuZXcgcmV2ZXJ0IGNvbW1pdCkKZ2l0IHJldmVydCA8Y29tbWl0LWhhc2g+CgojIFJlc2V0IHRvIGEgcHJldmlvdXMgY29tbWl0IChwcmVzZXJ2ZXMgY2hhbmdlcykKZ2l0IHJlc2V0IC0tc29mdCBIRUFEfjEKCiMgUmVzZXQgYW5kIGRpc2NhcmQgY2hhbmdlcyAodXNlIHdpdGggY2F1dGlvbikKZ2l0IHJlc2V0IC0taGFyZCBIRUFEfjEKYGBgCgotLS0KCiMjIDguIFN0YXNoCgpgYGBiYXNoCiMgU3Rhc2ggY3VycmVudCB1bmNvbW1pdHRlZCBjaGFuZ2VzCmdpdCBzdGFzaAoKIyBMaXN0IGFsbCBzdGFzaGVzCmdpdCBzdGFzaCBsaXN0CgojIEFwcGx5IHRoZSBtb3N0IHJlY2VudCBzdGFzaApnaXQgc3Rhc2ggcG9wCgojIEFwcGx5IGEgc3BlY2lmaWMgc3Rhc2gKZ2l0IHN0YXNoIGFwcGx5IHN0YXNoQHswfQpgYGAKCi0tLQoKIyMgOS4gUmVtb3RlcwoKYGBgYmFzaAojIFZpZXcgcmVtb3RlIFVSTHMKZ2l0IHJlbW90ZSAtdgoKIyBBZGQgYSByZW1vdGUKZ2l0IHJlbW90ZSBhZGQgb3JpZ2luIGh0dHBzOi8vZ2l0aHViLmNvbS91c2VybmFtZS9yZXBvLmdpdAoKIyBDaGFuZ2UgcmVtb3RlIFVSTApnaXQgcmVtb3RlIHNldC11cmwgb3JpZ2luIGh0dHBzOi8vZ2l0aHViLmNvbS91c2VybmFtZS9uZXctcmVwby5naXQKYGBgCgotLS0KCiMjIDEwLiBUeXBpY2FsIFdvcmtmbG93IEV4YW1wbGUKCmBgYGJhc2gKIyAxLiBDbG9uZSB0aGUgcmVwbwpnaXQgY2xvbmUgaHR0cHM6Ly9naXRodWIuY29tL3JhZ3B1dHRhL0FJVHJhaW5pbmcuZ2l0CmNkIEFJVHJhaW5pbmcKCiMgMi4gUHVsbCBsYXRlc3QgY2hhbmdlcwpnaXQgcHVsbCBvcmlnaW4gbWFpbgoKIyAzLiBDcmVhdGUgYSBmZWF0dXJlIGJyYW5jaApnaXQgY2hlY2tvdXQgLWIgZmVhdHVyZS9teS1mZWF0dXJlCgojIDQuIE1ha2UgeW91ciBjaGFuZ2VzIHRoZW4gc3RhZ2UgdGhlbQpnaXQgYWRkIC4KCiMgNS4gQ29tbWl0IHRoZSBjaGFuZ2VzCmdpdCBjb21taXQgLW0gImZlYXQ6IGFkZCBteS1mZWF0dXJlIgoKIyA2LiBQdXNoIHRvIHJlbW90ZQpnaXQgcHVzaCAtdSBvcmlnaW4gZmVhdHVyZS9teS1mZWF0dXJlCgojIDcuIE9wZW4gYSBQdWxsIFJlcXVlc3Qgb24gR2l0SHViIGFuZCBtZXJnZSBhZnRlciByZXZpZXcKYGBgCgotLS0KCj4gKipUaXA6KiogQWx3YXlzIGBnaXQgcHVsbGAgYmVmb3JlIHlvdSBzdGFydCB3b3JraW5nIHRvIGF2b2lkIG1lcmdlIGNvbmZsaWN0cy4K
+﻿# Git Commands Reference Guide
+
+A quick reference for commonly used Git commands for day-to-day development.
+
+---
+
+## 1. Setup & Configuration
+
+```bash
+# Set your username and email
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+
+# View all configuration
+git config --list
+```
+
+---
+
+## 2. Initialize & Clone
+
+```bash
+# Initialize a new repository
+git init
+
+# Clone an existing repository
+git clone https://github.com/username/repo.git
+
+# Clone a specific branch
+git clone -b <branch-name> https://github.com/username/repo.git
+```
+
+---
+
+## 3. Staging & Committing
+
+```bash
+# Check repository status
+git status
+
+# Add a specific file to staging
+git add <filename>
+
+# Add all changed files to staging
+git add .
+
+# Commit staged changes with a message
+git commit -m "Your commit message"
+
+# Add and commit in one step (tracked files only)
+git commit -am "Your commit message"
+
+# View commit history
+git log --oneline
+```
+
+---
+
+## 4. Push & Pull
+
+```bash
+# --- PUSH ---
+
+# Push local commits to the remote repository
+git push origin <branch-name>
+
+# Push to main branch
+git push origin main
+
+# Push and set upstream tracking (first time)
+git push -u origin <branch-name>
+
+# Force push (use with caution)
+git push --force origin <branch-name>
+
+# --- PULL ---
+
+# Fetch and merge remote changes into current branch
+git pull origin <branch-name>
+
+# Pull from main branch
+git pull origin main
+
+# Pull with rebase (avoids merge commits)
+git pull --rebase origin <branch-name>
+
+# Fetch only (no merge)
+git fetch origin
+```
+
+---
+
+## 5. Branching
+
+```bash
+# List all local branches
+git branch
+
+# List all remote branches
+git branch -r
+
+# Create a new branch
+git branch <branch-name>
+
+# Switch to a branch
+git checkout <branch-name>
+
+# Create and switch in one command
+git checkout -b <branch-name>
+
+# Delete a branch
+git branch -d <branch-name>
+```
+
+---
+
+## 6. Merge & Rebase
+
+```bash
+# Merge a branch into the current branch
+git merge <branch-name>
+
+# Rebase current branch onto another
+git rebase <branch-name>
+```
+
+---
+
+## 7. Undo & Reset
+
+```bash
+# Unstage a file
+git reset HEAD <filename>
+
+# Discard local changes in a file
+git checkout -- <filename>
+
+# Revert a specific commit (creates a new revert commit)
+git revert <commit-hash>
+
+# Reset to a previous commit (preserves changes)
+git reset --soft HEAD~1
+
+# Reset and discard changes (use with caution)
+git reset --hard HEAD~1
+```
+
+---
+
+## 8. Stash
+
+```bash
+# Stash current uncommitted changes
+git stash
+
+# List all stashes
+git stash list
+
+# Apply the most recent stash
+git stash pop
+
+# Apply a specific stash
+git stash apply stash@{0}
+```
+
+---
+
+## 9. Remotes
+
+```bash
+# View remote URLs
+git remote -v
+
+# Add a remote
+git remote add origin https://github.com/username/repo.git
+
+# Change remote URL
+git remote set-url origin https://github.com/username/new-repo.git
+```
+
+---
+
+## 10. Typical Workflow Example
+
+```bash
+# 1. Clone the repo
+git clone https://github.com/ragputta/AITraining.git
+cd AITraining
+
+# 2. Pull latest changes
+git pull origin main
+
+# 3. Create a feature branch
+git checkout -b feature/my-feature
+
+# 4. Make your changes then stage them
+git add .
+
+# 5. Commit the changes
+git commit -m "feat: add my-feature"
+
+# 6. Push to remote
+git push -u origin feature/my-feature
+
+# 7. Open a Pull Request on GitHub and merge after review
+```
+
+---
+
+> **Tip:** Always `git pull` before you start working to avoid merge conflicts.
